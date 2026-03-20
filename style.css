@@ -34,6 +34,13 @@
     width: 15rem;
     border-radius: .5rem;
 }
+.item img:hover{
+    cursor: pointer;
+    height: 13rem;
+    width: 13rem;
+    /* animation: ease-in 4ms ease-in 12ms infinite normal; */
+}
+
 
 p,span{
     font-family: sans-serif;
